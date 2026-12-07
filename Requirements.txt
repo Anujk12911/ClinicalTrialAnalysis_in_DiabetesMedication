@@ -1,0 +1,9 @@
+jupyter notebook ---------Running python Jupyter Notebooks
+Pandas---------------------Data cleaning and manipulation
+numpy---------------------Numerical calculations
+matplotlib----------------Data visualisation
+seaborn-------------------Statistical charts and visualisation
+scipy---------------------Statistical tests
+statsmodels---------------Regression analysis and ANOVA
+nbconvert-----------------Exporting notebooks to HTML and PDF
+
