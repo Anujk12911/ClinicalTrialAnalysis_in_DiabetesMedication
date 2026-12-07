@@ -147,8 +147,8 @@ The project applies several statistical techniques to investigate differences an
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   cd Clinical-Trial-Analysis
+   git clone https://github.com/Anujk12911/ClinicalTrialAnalysis_in_DiabetesMedication.git
+   cd ClinicalTrialAnalysis_in_DiabetesMedication
    ```
 
 2. Install the required dependencies:
