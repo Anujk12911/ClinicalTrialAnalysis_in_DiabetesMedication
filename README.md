@@ -1,6 +1,5 @@
 # ClinicalTrialAnalysis_in_DiabetesMedication
 
-# Clinical Trial Analysis: A New Diabetes Medication
 
 **Author:** Anuj Kumar  
 **Project Type:** Clinical Trial Data Analysis  
