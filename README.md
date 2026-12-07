@@ -45,15 +45,15 @@ The exploratory data analysis (EDA) examines participant characteristics, change
 ```text
 Clinical-Trial-Diabetes-Analysis/
 │
-├── Dataset/
+├── Assets/                   # Screenshots and visual outputs
+│
+├── Dataset/ 
 │   └── diabetes_medication_clinical_trial.csv
 │
-├── Assets/                   # Screenshots and visual outputs
+├── Docs/                             # Additional project documentation
 │
 ├── Notebooks/                        # Full Jupyter Notebook analysis
 │   └── Clinical_Trial_Analysis_Professional.ipynb
-│
-├── Docs/                             # Additional project documentation
 │
 ├── .gitignore                        # Git ignore rules
 ├── LICENSE                           # Project licence, if included
@@ -65,46 +65,22 @@ Clinical-Trial-Diabetes-Analysis/
 
 ## Analysis Approach
 
-The project follows a structured analytical workflow, beginning with data exploration and preparation before progressing to visualisation and statistical investigation.
+A complete step-by-step breakdown of the analytical methodology used in this project is available here:
 
-### 1. Data Loading and Exploration
+→ Docs/Analysis_Approach.md
 
-- Importing the required Python libraries.
-- Loading the clinical trial CSV dataset.
-- Examining the first and last records.
-- Reviewing dataset dimensions and variable information.
-- Generating descriptive statistics for numerical and categorical variables.
+This document covers:
 
-### 2. Data Quality and Preparation
-
-- Identifying missing values.
-- Examining variable data types.
-- Preparing numerical and categorical variables.
-- Preserving the original dataset.
-- Retaining missing adverse-event entries rather than automatically treating them as confirmed absences.
-
-### 3. Exploratory Data Analysis
-
-- Calculating average HbA1c measurements by study group.
-- Comparing treatment and placebo group measurements.
-- Calculating participant-level HbA1c changes from baseline.
-- Investigating HbA1c trends across follow-up periods.
-- Examining recorded adverse-event categories.
-
-### 4. Statistical Analysis
-
-- Applying Welch's independent samples t-test to compare final available HbA1c measurements between groups.
-- Using exploratory OLS ANOVA to investigate differences in HbA1c measurements.
-- Applying a chi-square test to examine associations between study group and recorded adverse-event categories.
-- Calculating Pearson correlation coefficients to explore relationships between numerical variables.
-
-### 5. Data Visualisation
-
-- Line charts illustrating HbA1c trends.
-- Boxplots comparing treatment and placebo distributions.
-- Bar charts displaying recorded adverse-event categories.
-- Scatterplots exploring relationships between numerical variables.
-- Age-group comparisons using boxplots.
+-Dataset loading, structure and initial exploration.
+-Data quality assessment and missing value handling.
+-Descriptive statistics and HbA1c analysis.
+-Treatment versus placebo group comparisons.
+-Participant-level HbA1c changes from baseline.
+-Visualisation of HbA1c trends over the 24-week study period.
+-Adverse-event category exploration.
+-Statistical hypothesis testing using Welch's independent-samples t-test.
+-Exploratory ANOVA and correlation analysis.
+-Key findings, limitations and interpretation.
 
 ---
 
@@ -214,7 +190,7 @@ The notebook uses a relative file path to load the dataset from the `Dataset/` d
 
 ## Visual Outputs
 
-Visualisations generated during the analysis are intended to be stored in the `Visualisations/` folder.
+Visualisations generated during the analysis are intended to be stored in the `Assets/` folder.
 
 These include:
 
